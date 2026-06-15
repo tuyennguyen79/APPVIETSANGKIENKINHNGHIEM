@@ -1,0 +1,6 @@
+{
+  "name": "SKKN 2026 PRO",
+  "description": "Hệ thống hỗ trợ viết Sáng kiến kinh nghiệm (SKKN), nghiên cứu sư phạm ứng dụng chuyên nghiệp của giáo viên, tích hợp trợ lý AI thông minh đạt tiêu chuẩn Bộ Giáo dục.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
